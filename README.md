@@ -23,4 +23,6 @@
 
 ## Contact
 
+LinkedIn: [Zohair Rami](https://www.linkedin.com/in/zohair-rami-43a297433/)
+
 Email: zohair2rami@gmail.com
